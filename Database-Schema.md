@@ -1,5 +1,5 @@
-| Users  |  |
-| ------------- | ------------- |
+| Users  |  | |
+| ------------- | ------------- |------------- |
 | id | int  |pk, not null|
 | userName  | varchar  |not null, unique|
 |email|varchar|not null, unique|
@@ -9,8 +9,8 @@
 
 
 
-| listings  |  |
-| ------------- | ------------- |
+| listings  |  | |
+| ------------- | ------------- |------------- |
 |id|int|pk, not null|
 |userId|int|FK, not null|
 |city|varchar|not null|
@@ -21,8 +21,8 @@
 |updatedAt|timestamp|
 
 
-| images  |  |
-| ------------- | ------------- |
+| images  |  | |
+| ------------- | ------------- |------------- |
 |id|int|pk, not null|
 |listingId|int|FK, not null|
 |url|varchar|unique,not null|
@@ -30,8 +30,8 @@
 |updatedAt|timestamp|
 
 
-| bookings  |  |
-| ------------- | ------------- |
+| bookings  |  | |
+| ------------- | ------------- |------------- |
 |id|int|pk, not null|
 |listingId|int|FK, not null|
 |userId|int|FK, not null|
