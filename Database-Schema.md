@@ -14,8 +14,6 @@
 |id|int|
 |userId|int|
 |city|varchar|
-|state|varchar|
-|country|varchar|
 |name|varchar|
 |price|decimal|
 |createdAt|timestamp|
